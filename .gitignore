@@ -1,0 +1,15 @@
+@"
+.env
+.env.*
+!.env.example
+
+*.exe
+*.dll
+*.log
+
+.vscode/
+.idea/
+bin/
+tmp/
+vendor/
+"@ | Set-Content .gitignore
