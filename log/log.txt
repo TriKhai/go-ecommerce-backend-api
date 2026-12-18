@@ -1,0 +1,2 @@
+{"level":"INFO","time":"2026-12-15T16:48:43.356+0700","caller":"cli/main.log.go:37","msg":"Info log","line":1}
+{"level":"ERROR","time":"2026-12-15T16:48:43.356+0700","caller":"cli/main.log.go:38","msg":"Error log","line":2}
